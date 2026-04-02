@@ -1,0 +1,15 @@
+body{
+    background-color: rgba(238, 205, 164, 0.72);
+    color: black;
+    font-family: "Playwrite IE", cursive;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 700px;
+    margin: 0;
+}
+button{
+    background-color: rgb(239, 191, 133);
+    color: black;
+    font-family: "Playwrite IE", cursive;
+}
